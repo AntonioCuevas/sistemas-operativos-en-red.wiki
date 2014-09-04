@@ -20,7 +20,3 @@
 #Listas
 
 1.Tipo 1
-
-2. Tipo 2
-
-⋅⋅* Tipo 3
