@@ -16,3 +16,9 @@
 **Arteriscos y _barra baja_**
 
 ~~Subrrayar~~
+
+#Listas
+
+1.
+2.
+..*
