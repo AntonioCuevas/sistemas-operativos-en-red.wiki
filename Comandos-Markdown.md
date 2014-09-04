@@ -10,6 +10,9 @@
 #Émfasis
 
 *Arterisco* o _Barra baja_
+
 *Arteriscos* o __Barras bajas__
-**Arteriscos y __barra baja_**
+
+**Arteriscos y _barra baja_**
+
 ~~Subrrayar~~
