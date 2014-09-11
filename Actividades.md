@@ -2,7 +2,7 @@
 
 **1. Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.**  
 
-La privacidad es menor  
+Hay riesgo de perdida de datos y si se cae el servidor le afecta a los dos equipos.
 
 **2. ¿Puede utilizarse cualquier versión de Linux Ubuntu como servidor de red?**  
 
@@ -42,4 +42,16 @@ Si si tiene suficiente capacidad como para almacenar el sistema operativo.
 
 Si que se pueden redimensionar las particiones, en mitad de la instalación te sale una ventana que te dice si deseas realizar alguna partición. La ventana que aparece es una como esta:  
 
-![](https://camo.githubusercontent.com/2ffbb8b74ef9f61ac5fd843539892bffe903c3cc/687474703a2f2f692e6779617a6f2e636f6d2f65616262323961636135343139323939633434373466303731653431313936632e706e67)
+![](https://camo.githubusercontent.com/2ffbb8b74ef9f61ac5fd843539892bffe903c3cc/687474703a2f2f692e6779617a6f2e636f6d2f65616262323961636135343139323939633434373466303731653431313936632e706e67)  
+
+Se puede realizar en todas las versiones de Ubuntu Server.
+
+**10. ¿Qué diferencia existe entre instalar el SO Linux Server de forma guiada o de forma manual?**
+
+En automático no podemos el elegir el formato de las particiones y en el manual si.
+
+**11. ¿Es obligatoria la partición swap para instalar Linux Server?
+
+Si que es obligatoria.
+
+**12. ¿Indica para qué se instalan los siguientes servicios durante la instalación de Linux Server: DNS, Samba SSH y Print Server?
