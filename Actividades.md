@@ -50,8 +50,8 @@ Se puede realizar en todas las versiones de Ubuntu Server.
 
 En automático no podemos el elegir el formato de las particiones y en el manual si.
 
-**11. ¿Es obligatoria la partición swap para instalar Linux Server?
+**11. ¿Es obligatoria la partición swap para instalar Linux Server?**
 
 Si que es obligatoria.
 
-**12. ¿Indica para qué se instalan los siguientes servicios durante la instalación de Linux Server: DNS, Samba SSH y Print Server?
+**12. ¿Indica para qué se instalan los siguientes servicios durante la instalación de Linux Server: DNS, Samba SSH y Print Server?**
