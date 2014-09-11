@@ -30,7 +30,7 @@ Las ventajas son que tendremos mas capacidad de almacenamiento, mas velocidad pa
 
 Son de tipo SCSI
 
-**7. ¿Qué sistemas de archivos puede gestionar Linux en sus particiones?
+**7. ¿Qué sistemas de archivos puede gestionar Linux en sus particiones?**
 
 Puede gestionar los de tipo ext
 
@@ -38,4 +38,8 @@ Puede gestionar los de tipo ext
 
 Si si tiene suficiente capacidad como para almacenar el sistema operativo.
 
-**9. ¿Se pueden redimensionar particiones durante el proceso de instalación en Linux Server? Indica, si es el caso, en qué versión se puede realizar esta operación.
+**9. ¿Se pueden redimensionar particiones durante el proceso de instalación en Linux Server? Indica, si es el caso, en qué versión se puede realizar esta operación.**
+
+Si que se pueden redimensionar las particiones, en mitad de la instalación te sale una ventana que te dice si deseas realizar alguna partición. La ventana que aparece es una como esta:  
+
+![](https://camo.githubusercontent.com/2ffbb8b74ef9f61ac5fd843539892bffe903c3cc/687474703a2f2f692e6779617a6f2e636f6d2f65616262323961636135343139323939633434373466303731653431313936632e706e67)
