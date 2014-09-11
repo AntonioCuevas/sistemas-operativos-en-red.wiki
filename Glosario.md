@@ -1,5 +1,7 @@
 #Glosario
 
+##Tema 6
+
 #####**LTS**:
 Es un mantenimiento extendido de una versión de ubuntu, esta versión se saca cada dos años y para una versión desktop da manteniento hasta 3 años y para un server 5 años de mantenimiento.(*Long Term Support*).
 ![](https://wiki.ubuntu.com/LTS?action=AttachFile&do=get&target=ubuntu-release-cycle-2.png)
