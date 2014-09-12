@@ -54,4 +54,17 @@ En automático no podemos el elegir el formato de las particiones y en el manual
 
 Si que es obligatoria.
 
-**12. ¿Indica para qué se instalan los siguientes servicios durante la instalación de Linux Server: DNS, Samba SSH y Print Server?**
+**12. ¿Indica para qué se instalan los siguientes servicios durante la instalación de Linux Server: DNS, Samba, SSH y Print Server?**
+
+DNS: el servicio de DNS es que asigna nombres a las ip.  
+Samba: Es para compartir archivos entre linux y windows.  
+SSH: Es para acceder remotamente a otras maquinas.  
+Printe Server: Servidor de impresión.  
+
+**13. ¿Qué ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?**  
+
+Se puede desinstalar una vez dentro de la maquina.
+
+**14. ¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
+
+Si que se pueden instalar perfectamente.  
