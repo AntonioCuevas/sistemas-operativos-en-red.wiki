@@ -30,6 +30,8 @@ Las ventajas son que tendremos mas capacidad de almacenamiento, mas velocidad pa
 
 Son de tipo SCSI
 
+[Video explicación particiones Linux](https://www.youtube.com/watch?v=g222ZFkgI4c)
+
 **7. ¿Qué sistemas de archivos puede gestionar Linux en sus particiones?**
 
 Puede gestionar los de tipo ext
