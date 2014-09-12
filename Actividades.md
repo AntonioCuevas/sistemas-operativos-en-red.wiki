@@ -30,7 +30,7 @@ Las ventajas son que tendremos mas capacidad de almacenamiento, mas velocidad pa
 
 Son de tipo SCSI
 
-[Video explicación particiones Linux](https://www.youtube.com/watch?v=g222ZFkgI4c)
+[Vídeo explicación particiones Linux](https://www.youtube.com/watch?v=g222ZFkgI4c)
 
 **7. ¿Qué sistemas de archivos puede gestionar Linux en sus particiones?**
 
@@ -70,3 +70,7 @@ Se puede desinstalar una vez dentro de la maquina.
 **14. ¿Se pueden instalar posteriormente en Linux Server los servicios no instalados durante el proceso de instalación?**
 
 Si que se pueden instalar perfectamente.  
+
+
+
+[Vídeo estructura directorios](https://www.youtube.com/watch?v=E_IHBKMrfOU)
