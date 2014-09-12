@@ -36,6 +36,8 @@ Son de tipo SCSI
 
 Puede gestionar los de tipo ext
 
+[Vídeo sistema de archivos](https://www.youtube.com/watch?v=ff514r99XKs)
+
 **8. ¿Puedo instalar un SO Linux en una partición en una partición que no está activa?**
 
 Si si tiene suficiente capacidad como para almacenar el sistema operativo.
