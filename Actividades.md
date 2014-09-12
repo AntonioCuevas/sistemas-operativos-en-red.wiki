@@ -56,10 +56,10 @@ Si que es obligatoria.
 
 **12. ¿Indica para qué se instalan los siguientes servicios durante la instalación de Linux Server: DNS, Samba, SSH y Print Server?**
 
-DNS: el servicio de DNS es que asigna nombres a las ip.  
-Samba: Es para compartir archivos entre linux y windows.  
-SSH: Es para acceder remotamente a otras maquinas.  
-Printe Server: Servidor de impresión.  
+*DNS*: el servicio de DNS es que asigna nombres a las ip.  
+*Samba*: Es para compartir archivos entre linux y windows.  
+*SSH*: Es para acceder remotamente a otras maquinas.  
+*Printe Server*: Servidor de impresión.  
 
 **13. ¿Qué ocurre si durante el proceso de instalación de Linux Server instalamos un servicio que posteriormente no vamos a utilizar?**  
 
