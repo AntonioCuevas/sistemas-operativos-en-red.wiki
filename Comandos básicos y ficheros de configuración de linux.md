@@ -24,10 +24,10 @@
 # Ficheros de configuración
 
 
-*/etc/hosts* :arrow_forward: Este fichero se guardan la relación entre dominios de internet y direcciones IP.  
+**/etc/hosts** :arrow_forward: Este fichero se guardan la relación entre dominios de internet y direcciones IP.  
 
-*/etc/hostname* :arrow_forward: En este fichero se guarda el nombre del equipo, el cual puedes editar para poner el que tu quieras.  
+**/etc/hostname** :arrow_forward: En este fichero se guarda el nombre del equipo, el cual puedes editar para poner el que tu quieras.  
 
-*/interfaces* :arrow_forward: Este fichero contiene información sobre la configuración de red.  
+**/interfaces** :arrow_forward: Este fichero contiene información sobre la configuración de red.  
 
-*environment* :arrow_forward: para guardar las rutas reestablecidas a los archivos ejecutables y también el idioma con el que trabajaremos.  
+**environment** :arrow_forward: para guardar las rutas reestablecidas a los archivos ejecutables y también el idioma con el que trabajaremos.  
