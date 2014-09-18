@@ -1,3 +1,6 @@
+# Comandos Linux
+
+
 **who:** Hace una lista de los usuarios logueados, con nombre de usuario, el tiempo que están conectados y desde donde se conectan.  
 
 **whoami:** Escribe el nombre de usuario de quien lo escribe.  
@@ -17,3 +20,14 @@
 
 **chmod:** Se usa para cambiar la protección o permisos de accesos a los archivos. Con un "+"añades permisos con un "-" los quitas. Hay permisos de "w" escritura, "r" lectura y "x" ejecución. Se les puede añadir a "u" usuario, "g" grupo u "o" otros. Tambien se puede añadir mediante números por ejemplo: "chmod 000" seria que el usuario, grupo y otros no tienen permisos ni de escritura, lectura y ejecución. 
 
+
+# Ficheros de configuración
+
+
+*/etc/hosts* :arrow_forward: Este fichero se guardan la relación entre dominios de internet y direcciones IP.  
+
+*/etc/hostname* :arrow_forward: En este fichero se guarda el nombre del equipo, el cual puedes editar para poner el que tu quieras.  
+
+*/interfaces* :arrow_forward: Este fichero contiene información sobre la configuración de red.  
+
+*environment* :arrow_forward: para guardar las rutas reestablecidas a los archivos ejecutables y también el idioma con el que trabajaremos.  
