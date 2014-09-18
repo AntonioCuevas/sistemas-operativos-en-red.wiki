@@ -15,4 +15,5 @@
 
 **chown:** Cambia el propietarios de un fichero.
 
-**chmod:** Se usa para cambiar la protección o permisos de accesos a los archivos.
+**chmod:** Se usa para cambiar la protección o permisos de accesos a los archivos. Con un "+"añades permisos con un "-" los quitas. Hay permisos de "w" escritura, "r" lectura y "x" ejecución. Se les puede añadir a "u" usuario, "g" grupo u "o" otros. Tambien se puede añadir mediante números por ejemplo: "chmod 000" seria que el usuario, grupo y otros no tienen permisos ni de escritura, lectura y ejecución. 
+
