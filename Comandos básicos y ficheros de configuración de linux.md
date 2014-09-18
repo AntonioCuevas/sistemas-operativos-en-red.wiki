@@ -31,3 +31,7 @@
 **/interfaces** :arrow_forward: Este fichero contiene información sobre la configuración de red.  
 
 **environment** :arrow_forward: para guardar las rutas reestablecidas a los archivos ejecutables y también el idioma con el que trabajaremos.  
+
+**interface loopback** :arrow_forward: Es una direccion IP que suele ser 127.0.0.1
+
+**interface ethernet0** :arrow_forward: Seria la primera interfaz de ethernet.
