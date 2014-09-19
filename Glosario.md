@@ -7,6 +7,8 @@
 * [LVM](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Glosario#lvm)
 * [Volver al tema 6](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/6.-Introducci%C3%B3n-a-los-sistemas-operativos-en-red,-Redes-con-Linux-Server#1-introducci%C3%B3n-a-los-so-en-red-linux-en-red)
 
+***
+
 [Enlaces Interesantes](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Glosario#enlaces-interesantes)
 
 #####**LTS**:
