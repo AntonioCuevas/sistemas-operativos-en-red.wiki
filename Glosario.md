@@ -7,7 +7,7 @@
 * [LVM](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Glosario#lvm)
 * [Volver al tema 6](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/6.-Introducci%C3%B3n-a-los-sistemas-operativos-en-red,-Redes-con-Linux-Server#1-introducci%C3%B3n-a-los-so-en-red-linux-en-red)
 
-[Enlaces Interesantes]()
+[Enlaces Interesantes](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Glosario#enlaces-interesantes)
 
 #####**LTS**:
 Es un mantenimiento extendido de una versión de ubuntu, esta versión se saca cada dos años y para una versión desktop da manteniento hasta 3 años y para un server 5 años de mantenimiento.(*Long Term Support*).
