@@ -81,11 +81,29 @@ Si que se pueden instalar perfectamente.
 ##Actividades Tema 7
 
 **1. ¿Puede iniciar root sesión en el equipo en el equipo directamente?**  
+
+Poder se puede pero no es lo mas recomendable porque dejas el equipo expuesto.  
+
 **2. ¿Qué significa un $ al final del prompt del símbolo del sistema en Linux?**  
+
+Indica un login de un usuario sin privilegios de root.  
+
 **3. ¿Y si aparece el carácter #?**  
+
+Que tienes privilegios de root.    
+
 **4. Di al menos dos formas de apagar el equipo si hemos iniciado sesión como root.**  
-**5. ¿Puede cualquier usuario programar el apagado del SO?**  
+
+Con el comando *halt* o *poweroff*.  
+
+**5. ¿Puede cualquier usuario programar el apagado del SO?** 
+
+No, necesitas usar *sudo*.  
+ 
 **6. ¿Los comando shutdown y reboot pueden utilizarse para el mismo?**  
+
+*reboot* únicamente sirve para reiniciar el sistema pero *shutdown* sirve para reiniciar, apagar o programar un reinicio o apagado.
+
 **7. ¿Qué hay que tener configurado en el equipo Linux Server para poder instalar paquetes adicionales?**  
 **8. ¿Cómo podemos saber qué puertos están abiertos en un equipo Linux Server?**  
 **9. ¿Qué paquetes son estrictamente necesarios para instalar la compartición de archivos y compatibilidad con Windows?**  
