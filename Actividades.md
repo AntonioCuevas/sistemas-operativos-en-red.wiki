@@ -92,4 +92,12 @@ Si que se pueden instalar perfectamente.
 **10. ¿Es necesario reiniciar el equipo tras instalar Samba?**  
 **11. ¿Que significa CUPS?**  
 **12. ¿Es lo mismo iniciar sesión en modo local que en modo remoto?**  
-**13 ¿Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?
+**13. ¿Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?**  
+**14. ¿Qué herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?**  
+**15. ¿Es lo mismo iniciar sesion con el Telnet que con SSH?**  
+**16. Si iniciamos sesión con un usuario estándar de forma remota en Linux Server, ¿podremos instalar software en Linux Server?**  
+**17. Si eliminamos un grupo , ¿que ocurre con los usuarios que pertenecen al mismo?**  
+**18. ¿Que comandos se utilizan para gestionar contraseñas?**  
+**19. ¿Que características tieen los usuarios que pertenecen al grupo admin?**  
+**20. ¿Puede un grupo contener otros grupos?**  
+**21. ¿Puede tener un usuario dos entradas en el fichero /etc/passwd?**  
