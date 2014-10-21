@@ -102,14 +102,32 @@ No, necesitas usar *sudo*.
  
 **6. ¿Los comando shutdown y reboot pueden utilizarse para el mismo?**  
 
-*reboot* únicamente sirve para reiniciar el sistema pero *shutdown* sirve para reiniciar, apagar o programar un reinicio o apagado.
+*reboot* únicamente sirve para reiniciar el sistema pero *shutdown* sirve para reiniciar, apagar o programar un reinicio o apagado.  
 
 **7. ¿Qué hay que tener configurado en el equipo Linux Server para poder instalar paquetes adicionales?**  
+
+Hay que tener los repositorios.  
+
 **8. ¿Cómo podemos saber qué puertos están abiertos en un equipo Linux Server?**  
+
+Usaremos el comando *netstat*.  
+
 **9. ¿Qué paquetes son estrictamente necesarios para instalar la compartición de archivos y compatibilidad con Windows?**  
+
+Es necesario tener samba para poder compartir archivos con linux.  
+
 **10. ¿Es necesario reiniciar el equipo tras instalar Samba?**  
+
+No, solo hace falta reiniciar el servicio smb.
+
 **11. ¿Que significa CUPS?**  
+
+Es un sistema de impresión modular para sistemas operativos de tipo Unix que permite que un ordenador actúe como servidor de impresión. Un ordenador que ejecuta CUPS actúa como un servidor que puede aceptar tareas de impresión desde otros ordenadores clientes, los procesa y los envía al servidor de impresión apropiado.  
+
 **12. ¿Es lo mismo iniciar sesión en modo local que en modo remoto?**  
+
+No es lo mismo porque en remoto no estas usando físicamente el ordenador al que te as conectado pero una vez conectado al ordenador que deseas si que es lo mismo que en modo local.  
+
 **13. ¿Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?**  
 **14. ¿Qué herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?**  
 **15. ¿Es lo mismo iniciar sesion con el Telnet que con SSH?**  
