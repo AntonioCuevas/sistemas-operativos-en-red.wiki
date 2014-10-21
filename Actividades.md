@@ -128,8 +128,13 @@ Es un sistema de impresión modular para sistemas operativos de tipo Unix que pe
 
 No es lo mismo porque en remoto no estas usando físicamente el ordenador al que te as conectado pero una vez conectado al ordenador que deseas si que es lo mismo que en modo local.  
 
-**13. ¿Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?**  
+**13. ¿Cual es el protocolo que se utiliza para iniciar sesión en forma remota en un equipo Linux Server?**
+
+El protocolo utilizado es el SSH (Secure SHell)
+  
 **14. ¿Qué herramienta se utiliza habitualmente para iniciar sesión en forma remota en Linux Server?**  
+
+Con SSH también.  
 **15. ¿Es lo mismo iniciar sesion con el Telnet que con SSH?**  
 **16. Si iniciamos sesión con un usuario estándar de forma remota en Linux Server, ¿podremos instalar software en Linux Server?**  
 **17. Si eliminamos un grupo , ¿que ocurre con los usuarios que pertenecen al mismo?**  
