@@ -1,3 +1,8 @@
+#ÍNDICE
+[Tema 6](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#actividades-tema-6)
+[Tema 7](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#actividades-tema-7)
+[Tema 8]()
+
 ##Actividades Tema 6
 
 **1. Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.**  
@@ -142,3 +147,6 @@ Con SSH también.
 **19. ¿Que características tieen los usuarios que pertenecen al grupo admin?**  
 **20. ¿Puede un grupo contener otros grupos?**  
 **21. ¿Puede tener un usuario dos entradas en el fichero /etc/passwd?**  
+
+
+##Actividades Tema 8
