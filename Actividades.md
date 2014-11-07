@@ -150,3 +150,11 @@ Con SSH también.
 
 
 ##Actividades Tema 8
+
+**1. ¿Qué nombre recibe el servicio de Samba?**
+El nombre viene de insertar dos vocales al protocolo estándar que Microsoft usa para sus redes, el SMB o server message block.  
+**2. ¿Es necesario reiniciar el equipo cuando terminamos de instalar Samba?**
+No es necesario reiniciar el equipo cuando terminamos de instalarlo.  
+**3. ¿Es necesario el paquete smbclient en el Servidor Linux?
+No hace falta, porque ese paquete es para el cliente solo.
+**4. ¿Se puede administrar Samba sin instalar SWAT?
