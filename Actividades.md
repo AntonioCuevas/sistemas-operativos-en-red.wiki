@@ -165,4 +165,8 @@ Si que tiene que ser la misma.
 El superusuario
 **7. ¿Con que comando se establecen contraseñas para los usuarios que desean administrar SWAT?**  
 smbpasswd -a
-**8. ¿De que forma se puede administrar SWAT desde otro equipo de la red?
+**8. ¿De que forma se puede administrar SWAT desde otro equipo de la red?**  
+Mediante SSH
+**9. ¿En que ubicación podemos encontrar el fichero de configuración smb.conf de Samba?**  
+etc/samba/smb.conf
+**10. ¿Qué indican los caracteres # y ; en el fichero smb.conf?**  
