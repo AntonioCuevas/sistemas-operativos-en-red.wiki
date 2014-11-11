@@ -155,6 +155,14 @@ Con SSH también.
 El nombre viene de insertar dos vocales al protocolo estándar que Microsoft usa para sus redes, el SMB o server message block.  
 **2. ¿Es necesario reiniciar el equipo cuando terminamos de instalar Samba?**
 No es necesario reiniciar el equipo cuando terminamos de instalarlo.  
-**3. ¿Es necesario el paquete smbclient en el Servidor Linux?
+**3. ¿Es necesario el paquete smbclient en el Servidor Linux?**  
 No hace falta, porque ese paquete es para el cliente solo.
-**4. ¿Se puede administrar Samba sin instalar SWAT?
+**4. ¿Se puede administrar Samba sin instalar SWAT?**  
+Si, editando el smb.conf a mano.
+**5. La contraseña de root para administrar SWAT, ¿tiene que ser obligatoriamente la misma que la que se utiliza para entrar en el sistema?**  
+Si que tiene que ser la misma.
+**6. ¿Qué usuarios pueden hacer que un equipo Linux se convierta en controlador de dominio?**  
+El superusuario
+**7. ¿Con que comando se establecen contraseñas para los usuarios que desean administrar SWAT?**  
+smbpasswd -a
+**8. ¿De que forma se puede administrar SWAT desde otro equipo de la red?
