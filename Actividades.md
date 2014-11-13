@@ -173,6 +173,6 @@ etc/samba/smb.conf
   
 **11. ¿Qué significa cada una de las partes de esta línea: http://localhost:901?**  
 El http:// es el protocolo de navegacion, el localhost la ip y el :901 es el puerto.  
-**12. ¿Puede cualquier usuario administrar SWAT?
+**12. ¿Puede cualquier usuario administrar SWAT?**  
 Solo los usuarios autorizados de samba.  
 **13. ¿En que parte de SWAT podemos modificar la configuración del servidor samba?**  
