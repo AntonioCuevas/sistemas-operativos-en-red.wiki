@@ -27,7 +27,7 @@ Los requerimiento minimos son:
 
 Utilizaremos el sistema de archivos de ext2, ext3 o ext4 que es la ultima version.
 
-**5. Si utilizamos el sistema de archivos **ext4** en servidores Linux, ¿qué ventajas y desventajas encontraremos respecto del sistema de archivos **ext3**?
+**5. Si utilizamos el sistema de archivos ext4** en servidores Linux, ¿qué ventajas y desventajas encontraremos respecto del sistema de archivos **ext3**?
 
 Las ventajas son que tendremos mas capacidad de almacenamiento, mas velocidad para escribir datos y ext4 permite escribir datos más de una vez, y el *journal* del ext4 esta mas optimizado y va mas rapido que el del ext3.
 
