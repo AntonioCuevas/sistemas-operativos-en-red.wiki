@@ -176,3 +176,14 @@ El http:// es el protocolo de navegacion, el localhost la ip y el :901 es el pue
 **12. ¿Puede cualquier usuario administrar SWAT?**  
 Solo los usuarios autorizados de samba.  
 **13. ¿En que parte de SWAT podemos modificar la configuración del servidor samba?**  
+En el apartado de configuración.  
+**14. ¿Qué significa cada uno de los siguientes parámetros en el fichero smb.conf?**  
+Workgroups es para los grupos de trabajo
+netbios name es para el nombre de la netbios  
+security es para el sistema de seguridad  
+preferred master es para los master preferidos  
+domain logons es para los dominios    
+**15. ¿Cómo se reinician los servicios de Samba?**  
+```
+[root@ localhost ~]# service smb restart
+```  
