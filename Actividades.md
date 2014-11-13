@@ -187,3 +187,24 @@ domain logons es para los dominios
 ```
 [root@ localhost ~]# service smb restart
 ```  
+**16. ¿Qué entrada del fichero smb.conf se utiliza para habilitar el inicio de sesión de sesión de usuarios en el controlador de dominio?**  
+domain logons  
+**17. ¿Qué comando se utiliza para listar los usuarios de Samba en un equipo?**  
+smbclient --list  
+**18. ¿Cuántas contraseñas tiene el root si es usuario Linux, administra SWAT y es usuario Samba?**  
+Tiene dos la de root y la de samba  
+**19. ¿De qué forma se asigna una contraseña Samba a un usuario?**  
+```
+root@curso:~# smbpasswd -a pepe
+New SMB password: ***** // Establecemos contraseña
+Retype new SMB password: ***** // Repetimos la contraseña'''
+Added user pepe.
+```
+**20. ¿Qué formas conoces de agregar usuarios Samba al sistema?**  
+```
+// Creación de un usuario en unix
+sudo useradd pepe
+Si deseamos que pepe pueda disfrutar de los servicios samba, debemos crear a pepe como usuario de samba ejecutando el siguiente comando:
+// Creación de un usuario de samba
+sudo smbpasswd -a pepe
+```
