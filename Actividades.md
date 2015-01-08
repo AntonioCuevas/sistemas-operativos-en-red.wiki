@@ -3,6 +3,23 @@
 [Tema 7](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#actividades-tema-7)  
 [Tema 8](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#actividades-tema-8)  
 
+##Actividades Tema 1
+
+**1. Indica al menos dos desventajas de la utilización de equipos en un red con o sin servidor**  
+
+Con servidor que tienes un ordenador que gestiona todos los datos y los usuarios de una red y sin el servidor no hay nadie que lo haga.
+
+**2. ¿Cuantos servicios necesita un SO como mínimo para ser servidor?** 
+ 
+Gestión de usuarios, compartición de recursos y seguridad.  
+
+**3. Indica al menos dos SO en entorno cliente y dos en entorno servidor.** 
+
+ 
+
+**4.¿Cuántos equipos puedo integrar en una red local con o sin servidor?**  
+
+
 ##Actividades Tema 6
 
 **1. Indica al menos dos desventajas de la utilización de equipos en una red con o sin servidor.**  
