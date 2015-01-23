@@ -15,9 +15,23 @@ Gestión de usuarios, compartición de recursos y seguridad.
 
 **3. Indica al menos dos SO en entorno cliente y dos en entorno servidor.** 
 
+**4. ¿Cuantos equipos puedo integrar en una red local con o sin servidor?**  
+
+**5. ¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware? Indica los requerimientos minimos de instalación para este sistema operativo.**  
+
+**6. ¿Qué sistema de archivos utilizaremos normalmente para instalar equipo en entorno Windows Server?**  
+
+**7. Si utilizamos el sistema de archivos FAT en servidores Windows, ¿qué ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?** 
+
+**8. ¿De qué tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?** 
+
+**9. ¿Puedo instalar un SO en una partición que no esta activa?**  
+
+
+
  
 
-**4.¿Cuántos equipos puedo integrar en una red local con o sin servidor?**  
+
 
 
 ##Actividades Tema 6
