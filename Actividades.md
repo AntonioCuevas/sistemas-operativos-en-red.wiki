@@ -15,7 +15,21 @@ Gestión de usuarios, compartición de recursos y seguridad.
 
 **3. Indica al menos dos SO en entorno cliente y dos en entorno servidor.** 
 
+sistemas operativos en entorno cliente:  
+
+– Windows XP  
+  
+– Windows 7  
+
+sistemas operativos en entorno servidor:  
+
+– Windows server 2003  
+
+– Ubuntu server  
+
 **4. ¿Cuantos equipos puedo integrar en una red local con o sin servidor?**  
+
+
 
 **5. ¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware? Indica los requerimientos minimos de instalación para este sistema operativo.**  
 
@@ -27,7 +41,15 @@ Gestión de usuarios, compartición de recursos y seguridad.
 
 **9. ¿Puedo instalar un SO en una partición que no esta activa?**  
 
+**10. ¿Se pueden redimensionar particiones durante el proceso de instalación en Windows Server? Indica si es el caso, en que versión se puede realizar esta operación.**  
 
+**11. ¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?**  
+
+**12. Indica que servicios o funciones están instalados en Windows 2008 R2 server al terminar la instalacion del SO.**  
+
+#Tema 2
+
+**
 
  
 
