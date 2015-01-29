@@ -75,9 +75,47 @@ Si que se pueden instalar en particiones de tipo FAT32
 
 !()[http://i.gyazo.com/109bc9a8c335f804552e092ccd4888ae.png]
 
-#Tema 2
+#Actividades Tema 2
 
-**
+**1. ¿Todas las versiones de Windows pueden trabajar en varias plataformas hardware?**  
+
+**2. ¿Cuál es la característica que determina la potabilidad de estos SO?**  
+
+**3. ¿Se puede iniciar Windows Server en modo seguro?**  
+
+**4. Si suspendemos el equipo y se corta el suministro de corriente eléctrico, ¿qué ocurre en el sistema?
+
+**5. ¿Es lo mismo un dominio que el Directorio Activo o Active Directory?
+
+**6. ¿Un grupo se considera unidad organizativa?**  
+
+**7. Pon un ejemplo de un nombre completo de dominio.**  
+
+**8. ¿Es lo mismo un bosque que un árbol?**  
+
+**9. ¿Cuándo se crea el dominio raíz en una organización?**  
+
+**10. ¿Quién contiene la configuración del bosque?**  
+
+**11. Cuando agregamos nuvos dominios, ¿qué tipo de elemento añadimos a la infraestructura de DA?**  
+
+**12. Para crear una nueva estructura de dominio, ¿qué pasos tenemos que seguir?**  
+
+**13. ¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?**  
+
+**14. ¿Y un controlador de dominio adicional para un bosque?**  
+
+**15. ¿Qué tipos de objetos se manejas normalmente en DA?**  
+
+**16.
+
+
+
+
+
+
+
+
 
  
 
