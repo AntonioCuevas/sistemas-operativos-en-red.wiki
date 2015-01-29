@@ -46,7 +46,14 @@ Si que se puede instalar en cualquier hardware, los requerimientos son:
 
 **6. ¿Qué sistema de archivos utilizaremos normalmente para instalar equipo en entorno Windows Server?**  
 
+En los viejos FAT, pero en los nuevos usaremos NTFS.  
+
 **7. Si utilizamos el sistema de archivos FAT en servidores Windows, ¿qué ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?** 
+
+Ventajas:  
+Que el FAT al formatearlo, pierde menos capacidad que el NTFS
+Desventajas:  
+El disco duro se divide en bloques y es limitado
 
 **8. ¿De qué tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?** 
 
