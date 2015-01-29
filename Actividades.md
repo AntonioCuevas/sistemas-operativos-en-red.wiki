@@ -42,7 +42,7 @@ Numero de Direcciones Locales 256
 
 Si que se puede instalar en cualquier hardware, los requerimientos son:
 
-()[http://i.gyazo.com/5e7714afab3409d1dc65d910bc4126d3.png]
+![](http://i.gyazo.com/5e7714afab3409d1dc65d910bc4126d3.png)
 
 **6. ¿Qué sistema de archivos utilizaremos normalmente para instalar equipo en entorno Windows Server?**  
 
