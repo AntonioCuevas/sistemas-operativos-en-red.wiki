@@ -149,11 +149,50 @@ Si que se pueden instalar en particiones de tipo FAT32
 
 **16. ¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?**  
 
-**17. ¿Quiénes pueden establecer relaciones de confianza entre dominios?
+**17. ¿Quiénes pueden establecer relaciones de confianza entre dominios?** 
 
-**18. Si montamos ha relacion de confianza bidireccional del dominio1 con el dominio2
+**18. Si montamos ha relacion de confianza bidireccional del dominio1 con el dominio2 y del dominio3, ¿qué implicaciones tendrá este proceso?**  
 
- 
+ **19. ¿Cuántas plantillas de usuario se pueden crear en Directorio Activo?**  
+
+
+#Actividades Tema 4
+
+**1. Una vez que tenemos integrado un equipo en un dominio, ¿podemos configurarlo para que forme solamente aparte un grupo de trabajo?**  
+
+**2. ¿Qué hay que tener en cuenta antes de integrar un cliente en un dominio?**  
+
+**3. ¿De qué formas se pueden unir clientes Windows a un dominio con Windows Server?**  
+
+**4. ¿Es necesario que el clientes que se va a integrar en un dominio cuente con una dirección IP válida?**  
+
+**5. ¿Podemos integrar un equipo en dos dominios diferentes?**  
+
+**6. ¿Se puede iniciar sesión en modo local si el equipo cliente está unido a un dominio?**  
+
+**7. ¿El inicio de sesion yaiza@midominio.es es un nombre de inicio de sesión válido?¿En que tipo de cliente Windows?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
