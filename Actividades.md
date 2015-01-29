@@ -29,8 +29,15 @@ sistemas operativos en entorno servidor:
 
 **4. ¿Cuantos equipos puedo integrar en una red local con o sin servidor?**  
 
+– Clase A -  
+Numero de Direcciones Locales 16.777.216  
 
+– Clase B -  
+Numero de Direcciones Locales 65.536   
 
+– Clase C -  
+Numero de Direcciones Locales 256  
+ 
 **5. ¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware? Indica los requerimientos minimos de instalación para este sistema operativo.**  
 
 **6. ¿Qué sistema de archivos utilizaremos normalmente para instalar equipo en entorno Windows Server?**  
