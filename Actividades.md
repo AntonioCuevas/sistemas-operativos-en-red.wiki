@@ -57,13 +57,23 @@ El disco duro se divide en bloques y es limitado
 
 **8. ¿De qué tipo son las particiones que pueden gestionar los SO de la familia Server de Windows?** 
 
+Las primarias, la mas importante, es donde se instala el sistema operativo, las extendidas, es una partición de almacenamiento, las unidades lógicas.  
+
 **9. ¿Puedo instalar un SO en una partición que no esta activa?**  
+
+Si, siempre y cuando tengamos en la partición activa un gestor de arranque de particiones, como grub.  
 
 **10. ¿Se pueden redimensionar particiones durante el proceso de instalación en Windows Server? Indica si es el caso, en que versión se puede realizar esta operación.**  
 
+En windows server 2008 si, se puede redimensionar; en windows server 2003, no se puede redimensionar, solo borrar y crear.  
+
 **11. ¿Se puede instalar Windows 2008 R2 Server en particiones de tipo FAT32?**  
 
+Si que se pueden instalar en particiones de tipo FAT32  
+
 **12. Indica que servicios o funciones están instalados en Windows 2008 R2 server al terminar la instalacion del SO.**  
+
+!()[http://i.gyazo.com/109bc9a8c335f804552e092ccd4888ae.png]
 
 #Tema 2
 
