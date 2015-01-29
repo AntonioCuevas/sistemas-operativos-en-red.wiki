@@ -40,6 +40,10 @@ Numero de Direcciones Locales 256
  
 **5. ¿Se puede instalar Windows 2008 R2 Server en cualquier tipo de hardware? Indica los requerimientos minimos de instalación para este sistema operativo.**  
 
+Si que se puede instalar en cualquier hardware, los requerimientos son:
+
+()[http://i.gyazo.com/5e7714afab3409d1dc65d910bc4126d3.png]
+
 **6. ¿Qué sistema de archivos utilizaremos normalmente para instalar equipo en entorno Windows Server?**  
 
 **7. Si utilizamos el sistema de archivos FAT en servidores Windows, ¿qué ventajas y desventajas encontraremos respecto del sistema de archivos NTFS?** 
