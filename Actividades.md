@@ -107,15 +107,51 @@ Si que se pueden instalar en particiones de tipo FAT32
 
 **15. ¿Qué tipos de objetos se manejas normalmente en DA?**  
 
-**16.
+**16. ¿De qué forma se reconoce cada objeto en el sistema?**  
+
+**17. ¿Qué tipos de usuarios podemos administrar desde la herramienta Administración de equipos?**  
+
+**18. ¿Es necesario configurar el servicio DNS para dar de alta un controlador de dominio en Windows Server?**  
 
 
 
+#Actividades Tema 3
 
+**1. ¿Con qué herramienta crearemos usuarios en un equipo Windows Server que ha sido promovido a controlador de dominio?**  
 
+**2. ¿En qué equipo de la red podrán iniciar sesión estos usuarios?**  
 
+**3. Cuando tenemos promovido un equipo de Windows Server a controlador de dominio, ¿Podemos crear usuarios locales para iniciar sesión en el equipo?**  
 
+**4. ¿Desde donde podemos crear grupos en el Directorio Activo?**  
 
+**5. ¿Es necesario crear los grupos en la unidad organizativa en la que vienen creados los grupos integrados en el sistema?
+
+**6. ¿Cuántos grupos podemos crear en un euqipo con Directorio activo?**  
+
+**7. Si eliminamos un grupo de usuarios, ¿eliminamos los usuarios que pertenecen al mismo?**  
+
+**8. ¿Podemos añadir grupos a otros grupos de usuarios?**  
+
+**9. ¿Podemos tener creados dos grupos con el mismo nombre ne dos unidades organizativas diferentes?
+
+**10. ¿Es obligatorio asignas una contraseña cuando se crea un usuario de Directorio Activo?
+
+**11. ¿Para que sirve el nombre NetBios de un usuario de Directorio Activo?**  
+
+**12. ¿Qué ocurre si modificamos el login de un usuario de Directorio Activo?**  
+
+**13. ¿Se pueden crear dos usuarios con el mismo nombre pero con distinto login?**  
+
+**14. Si una cuenta de usuario está deshabilitada, ¿este podrá iniciar sesión en el sistema?** 
+
+**15. ¿Es obligatorio configurar el servicio DNS para que los usuarios se puedan en validar el dominio?**  
+
+**16. ¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?**  
+
+**17. ¿Quiénes pueden establecer relaciones de confianza entre dominios?
+
+**18. Si montamos ha relacion de confianza bidireccional del dominio1 con el dominio2
 
  
 
