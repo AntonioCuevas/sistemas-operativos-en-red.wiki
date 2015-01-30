@@ -34,14 +34,14 @@ Y después activamos la conexión en remoto para los equipos de la red unicament
 
 Después de realizar todos estos pasos vamos a instalar el directorio activo
 
-![](http://imageshack.com/a/img910/3753/PGmOyG.png)
+![](http://imageshack.com/a/img538/3808/036wIz.png)
 ![](http://imageshack.com/a/img537/3026/x6V8Ot.png)
 Aquí le tenemos que dar a si
 ![](http://imageshack.com/a/img633/695/pS6Jjf.png)
 ![](http://imageshack.com/a/img903/9546/0i3jHk.png)
 ![](http://imageshack.com/a/img905/2674/BjoRAI.png)
 ![](http://imageshack.com/a/img908/8462/gHNXk4.png)
-![](http://imageshack.com/a/img538/3808/036wIz.png)
+![](http://imageshack.com/a/img910/3753/PGmOyG.png)
 ![](http://imageshack.com/a/img901/3351/mRKLNd.png)
 ![](http://imageshack.com/a/img540/4554/cyuR3v.png)
 ![](http://imageshack.com/a/img540/9066/OFkK2b.png)
