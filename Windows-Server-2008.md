@@ -13,3 +13,12 @@
 ![](http://i.gyazo.com/4aa2f53c81c74df1f18184f77f32a21c.png)
 
 Y así concluye la instalación del Windows Server 2008 :ok_hand: 
+
+#Conexión remota Windows Server 2008
+
+Primero vamos a cambiar el nombre del equipo por el de TM-DC6-2K8
+
+![](http://i.gyazo.com/a1ea301f23e43d45f21062a05b5002e6.png)
+
+Lo siguiente que vamos a hacer es cambiar la IP por una estatica
+
