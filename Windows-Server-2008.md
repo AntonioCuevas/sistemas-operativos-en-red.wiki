@@ -22,3 +22,4 @@ Primero vamos a cambiar el nombre del equipo por el de TM-DC6-2K8
 
 Lo siguiente que vamos a hacer es cambiar la IP por una estatica
 
+![](http://i.gyazo.com/b84ed9bce7a57a36f3c887000784b223.png)
