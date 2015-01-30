@@ -1,3 +1,5 @@
+#Instalación Windows Server 2008
+
 ![](http://i.gyazo.com/ef52a46bcb6aa6baf52edb0c86f3cf55.png)
 ![](http://i.gyazo.com/8bea342e0de0af3195a47e14ca8f2b79.png)
 ![](http://i.gyazo.com/dffe5d4a6339bb80301706a90fa65ec9.png)
@@ -8,3 +10,6 @@
 ![](http://i.gyazo.com/9af79ffdd72d585a66c708bc9526ae07.png)
 ![](http://i.gyazo.com/2f97521559d807152baac249757c022c.png)
 ![](http://i.gyazo.com/b0525f79118f501ff255fc9e813603cb.png)
+![](http://i.gyazo.com/4aa2f53c81c74df1f18184f77f32a21c.png)
+
+Y así concluye la instalación del Windows Server 2008 :ok_hand: 
