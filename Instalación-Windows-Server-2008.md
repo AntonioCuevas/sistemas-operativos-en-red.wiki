@@ -5,3 +5,6 @@
 ![](http://i.gyazo.com/94914ed6ecb80cfb6688ea3b3445cdf5.png)
 ![](http://i.gyazo.com/eea8ef7b1190298e78076fb1f2e16ede.png)
 ![](http://i.gyazo.com/731b61b48dc01b4b555a4e53ec5b53d8.png)
+![](http://i.gyazo.com/9af79ffdd72d585a66c708bc9526ae07.png)
+![](http://i.gyazo.com/2f97521559d807152baac249757c022c.png)
+![](http://i.gyazo.com/b0525f79118f501ff255fc9e813603cb.png)
