@@ -1,1 +1,7 @@
 ![](http://i.gyazo.com/ef52a46bcb6aa6baf52edb0c86f3cf55.png)
+![](http://i.gyazo.com/8bea342e0de0af3195a47e14ca8f2b79.png)
+![](http://i.gyazo.com/dffe5d4a6339bb80301706a90fa65ec9.png)
+![](http://i.gyazo.com/14a1a75b6f34c7dfdc6ed02f2612486e.png)
+![](http://i.gyazo.com/94914ed6ecb80cfb6688ea3b3445cdf5.png)
+![](http://i.gyazo.com/eea8ef7b1190298e78076fb1f2e16ede.png)
+![](http://i.gyazo.com/731b61b48dc01b4b555a4e53ec5b53d8.png)
