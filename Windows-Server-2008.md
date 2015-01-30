@@ -23,3 +23,12 @@ Primero vamos a cambiar el nombre del equipo por el de TM-DC6-2K8
 Lo siguiente que vamos a hacer es cambiar la IP por una estatica
 
 ![](http://i.gyazo.com/b84ed9bce7a57a36f3c887000784b223.png)
+
+Ahora habilitamos los comentarios y las actualizaciones
+
+![](http://i.gyazo.com/8f20c862a9f62a3c8b6489b013a23b30.png)
+
+Y después activamos la conexión en remoto para los equipos de la red unicamente
+
+![](http://i.gyazo.com/a9da62a38e2e79cf70bdfb4d9d60dd81.png)
+
