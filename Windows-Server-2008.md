@@ -45,3 +45,11 @@ Aquí le tenemos que dar a si
 ![](http://imageshack.com/a/img901/3351/mRKLNd.png)
 ![](http://imageshack.com/a/img540/4554/cyuR3v.png)
 ![](http://imageshack.com/a/img540/9066/OFkK2b.png)
+
+# Preparación Windows 7 para conexión remota
+
+Primero cambiamos el nombre a la maquina virtual de windows 7
+
+![](http://i.gyazo.com/176c3341ec94d22f14342ab91f644ad6.png)
+
+![](http://i.gyazo.com/82e786a7d923a1c08bdf85f5b36fd6e0.png)
