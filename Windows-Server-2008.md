@@ -53,3 +53,8 @@ Primero cambiamos el nombre a la maquina virtual de windows 7
 ![](http://i.gyazo.com/176c3341ec94d22f14342ab91f644ad6.png)
 
 ![](http://i.gyazo.com/82e786a7d923a1c08bdf85f5b36fd6e0.png)
+
+Ahora ponemos el nombre de dominio, en mi caso tamefoantonio.com
+
+![](http://i.gyazo.com/262d2d895ba0eab224282851323c1c89.png)
+
