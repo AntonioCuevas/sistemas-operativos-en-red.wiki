@@ -63,3 +63,13 @@ Después saldrá una ventana y nos logearemos
 ![](http://imageshack.com/a/img540/8936/2x6GK0.png)
 
 ![](http://imageshack.com/a/img540/1153/tpk5MR.png)
+
+Después de esto nos pedirá que reiniciemos el ordenador, reiniciamos iniciamos sesión y nos vamos a conectarnos remotamente
+
+![](http://imageshack.com/a/img907/9215/f9pFTJ.png)
+
+![](http://imageshack.com/a/img673/7705/XYCEw3.png)
+
+![](http://imageshack.com/a/img673/1387/07EgNL.png)
+
+Y con esto ya estamos conectados remotamente al servidor Windows Server 2008
