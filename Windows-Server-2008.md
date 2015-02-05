@@ -58,3 +58,8 @@ Ahora ponemos el nombre de dominio, en mi caso tamefoantonio.com
 
 ![](http://i.gyazo.com/262d2d895ba0eab224282851323c1c89.png)
 
+Después saldrá una ventana y nos logearemos
+
+![](http://imageshack.com/a/img540/8936/2x6GK0.png)
+
+![](http://imageshack.com/a/img540/1153/tpk5MR.png)
