@@ -73,7 +73,7 @@ Si que se pueden instalar en particiones de tipo FAT32
 
 **12. Indica que servicios o funciones están instalados en Windows 2008 R2 server al terminar la instalacion del SO.**  
 
-!()[http://i.gyazo.com/109bc9a8c335f804552e092ccd4888ae.png]
+![](http://i.gyazo.com/109bc9a8c335f804552e092ccd4888ae.png)
 
 #Actividades Tema 2
 
