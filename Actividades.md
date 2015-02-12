@@ -213,15 +213,39 @@ No, tiene que estar habilitada
 
 **15. ¿Es obligatorio configurar el servicio DNS para que los usuarios se puedan en validar el dominio?**  
 
-
+No es necesario
 
 **16. ¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?**  
 
-**17. ¿Quiénes pueden establecer relaciones de confianza entre dominios?** 
+Si que es necesario
 
-**18. Si montamos ha relacion de confianza bidireccional del dominio1 con el dominio2 y del dominio3, ¿qué implicaciones tendrá este proceso?**  
+**17. ¿Quiénes pueden establecer relaciones de confianza entre dominios?**  
+
+Los administradores
+
+**18. Si montamos ha relación de confianza bidireccional del dominio1 con el dominio2 y del dominio3, ¿qué implicaciones tendrá este proceso?**  
+
+
 
  **19. ¿Cuántas plantillas de usuario se pueden crear en Directorio Activo?**  
+
+Las que queramos
+
+**20. Si eliminamos la plantilla de usuario con la que hemos creado otros usuarios, ¿estos se eliminán también?**  
+
+Los usuarios no se eliminan solo se elimina la plantilla que queramos
+
+**21. ¿Se puede utilizar el nombre paco\user como nombre de usuario de Directorio Activo?**  
+
+No
+
+**22. ¿Quienes pueden establecer delegaciones de uso y administración de dominios?**  
+
+Los administradores de la red
+
+**23. Una vez realizada la delegación de control, ¿se podrá administrar un dominio desde un cliente?**  
+
+Si, si tienes permisos de administrador
 
 
 #Actividades Tema 4
