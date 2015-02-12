@@ -103,17 +103,27 @@ No se considera una unidad organizativa esta compuesta por un conjunto de objeto
 
 **7. Pon un ejemplo de un nombre completo de dominio.**  
 
-
+tamefoantonio.com
 
 **8. ¿Es lo mismo un bosque que un árbol?**  
 
+No es lo mismo, un árbol es un conjunto de dominios y una bosque es un conjunto de arboles de dominio.
+
 **9. ¿Cuándo se crea el dominio raíz en una organización?**  
+
+Cuando se crea el directorio activo, ya que tienes que crear dicho dominio raíz
 
 **10. ¿Quién contiene la configuración del bosque?**  
 
+El directorio activo o Active Directory
+
 **11. Cuando agregamos nuevos dominios, ¿qué tipo de elemento añadimos a la infraestructura de DA?**  
 
+Agregamos subdorminios
+
 **12. Para crear una nueva estructura de dominio, ¿qué pasos tenemos que seguir?**  
+
+
 
 **13. ¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?**  
 
