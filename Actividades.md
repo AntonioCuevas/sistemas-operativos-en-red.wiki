@@ -123,21 +123,31 @@ Agregamos subdorminios
 
 **12. Para crear una nueva estructura de dominio, ¿qué pasos tenemos que seguir?**  
 
-
+Ejecutamos el dcpromo, creamos un dominio nuevo en un bosque nuevo
 
 **13. ¿Se puede instalar un controlador de dominio adicional a un controlador de dominio principal?**  
 
+Añadiendo subdominios
+
 **14. ¿Y un controlador de dominio adicional para un bosque?**  
+
+Añadiendo nuevos arboles al bosque
 
 **15. ¿Qué tipos de objetos se manejas normalmente en DA?**  
 
+Usuarios globales, Grupos, Equipos, Unidades organizativas
+
 **16. ¿De qué forma se reconoce cada objeto en el sistema?**  
+
+
 
 **17. ¿Qué tipos de usuarios podemos administrar desde la herramienta Administración de equipos?**  
 
+Los usuarios globales si tenemos instalado el directorio activo
+
 **18. ¿Es necesario configurar el servicio DNS para dar de alta un controlador de dominio en Windows Server?**  
 
-
+Si que hay que configurarlo.
 
 #Actividades Tema 3
 
