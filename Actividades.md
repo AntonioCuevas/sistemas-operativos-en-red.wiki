@@ -157,33 +157,63 @@ Si que hay que configurarlo.
 
 **1. ¿Con qué herramienta crearemos usuarios en un equipo Windows Server que ha sido promovido a controlador de dominio?**  
 
+Con herramientas administrativas
+
 **2. ¿En qué equipo de la red podrán iniciar sesión estos usuarios?**  
+
+En el equipo local
 
 **3. Cuando tenemos promovido un equipo de Windows Server a controlador de dominio, ¿Podemos crear usuarios locales para iniciar sesión en el equipo?**  
 
+No, solo globales que también podrán entrar en el equipo
+
 **4. ¿Desde donde podemos crear grupos en el Directorio Activo?**  
 
-**5. ¿Es necesario crear los grupos en la unidad organizativa en la que vienen creados los grupos integrados en el sistema?
+En la herramienta Usuarios y grupos
 
-**6. ¿Cuántos grupos podemos crear en un euqipo con Directorio activo?**  
+**5. ¿Es necesario crear los grupos en la unidad organizativa en la que vienen creados los grupos integrados en el sistema?**  
+
+No
+
+**6. ¿Cuántos grupos podemos crear en un equipo con Directorio activo?**  
+
+Los que queramos
 
 **7. Si eliminamos un grupo de usuarios, ¿eliminamos los usuarios que pertenecen al mismo?**  
 
+No, solo eliminamos el grupo los usuarios permanecen
+
 **8. ¿Podemos añadir grupos a otros grupos de usuarios?**  
 
-**9. ¿Podemos tener creados dos grupos con el mismo nombre ne dos unidades organizativas diferentes?
+Si que podemos
 
-**10. ¿Es obligatorio asignas una contraseña cuando se crea un usuario de Directorio Activo?
+**9. ¿Podemos tener creados dos grupos con el mismo nombre en dos unidades organizativas diferentes?**  
+
+No puede haber dos grupos con el mismo nombre
+
+**10. ¿Es obligatorio asignar una contraseña cuando se crea un usuario de Directorio Activo?**  
+
+Si que es obligatorio
 
 **11. ¿Para que sirve el nombre NetBios de un usuario de Directorio Activo?**  
 
+Para identificarse
+
 **12. ¿Qué ocurre si modificamos el login de un usuario de Directorio Activo?**  
+
+Que se cambiara el nombre con el que iniciamos sesión
 
 **13. ¿Se pueden crear dos usuarios con el mismo nombre pero con distinto login?**  
 
+No pueden tener el mismo nombre
+
 **14. Si una cuenta de usuario está deshabilitada, ¿este podrá iniciar sesión en el sistema?** 
 
+No, tiene que estar habilitada
+
 **15. ¿Es obligatorio configurar el servicio DNS para que los usuarios se puedan en validar el dominio?**  
+
+
 
 **16. ¿Es necesario configurar el servicio DNS para establecer conectividad entre dominios sin relaciones de confianza?**  
 
