@@ -79,17 +79,31 @@ Si que se pueden instalar en particiones de tipo FAT32
 
 **1. ¿Todas las versiones de Windows pueden trabajar en varias plataformas hardware?**  
 
+Si que pueden
+
 **2. ¿Cuál es la característica que determina la potabilidad de estos SO?**  
+
+La multitarea real
 
 **3. ¿Se puede iniciar Windows Server en modo seguro?**  
 
-**4. Si suspendemos el equipo y se corta el suministro de corriente eléctrico, ¿qué ocurre en el sistema?
+Si, pulsando f8 antes de que se cargue el sistema operativo, saldrán una serie de características de recuperación del sistema. Entre ellas se encontrará modo seguro
 
-**5. ¿Es lo mismo un dominio que el Directorio Activo o Active Directory?
+**4. Si suspendemos el equipo y se corta el suministro de corriente eléctrico, ¿qué ocurre en el sistema?**  
+
+Que cuando lo inicias, arranca en modo seguro para resolver los fallos
+
+**5. ¿Es lo mismo un dominio que el Directorio Activo o Active Directory?**  
+
+Si que es lo mismo lo único que esta en ingles
 
 **6. ¿Un grupo se considera unidad organizativa?**  
 
+No se considera una unidad organizativa esta compuesta por un conjunto de objetos o unidades organizatovas y un grupo es un conjunto de objeto del mismo tipo
+
 **7. Pon un ejemplo de un nombre completo de dominio.**  
+
+
 
 **8. ¿Es lo mismo un bosque que un árbol?**  
 
@@ -97,7 +111,7 @@ Si que se pueden instalar en particiones de tipo FAT32
 
 **10. ¿Quién contiene la configuración del bosque?**  
 
-**11. Cuando agregamos nuvos dominios, ¿qué tipo de elemento añadimos a la infraestructura de DA?**  
+**11. Cuando agregamos nuevos dominios, ¿qué tipo de elemento añadimos a la infraestructura de DA?**  
 
 **12. Para crear una nueva estructura de dominio, ¿qué pasos tenemos que seguir?**  
 
