@@ -262,7 +262,47 @@ Si, si tienes permisos de administrador
 
 **6. ¿Se puede iniciar sesión en modo local si el equipo cliente está unido a un dominio?**  
 
-**7. ¿El inicio de sesion yaiza@midominio.es es un nombre de inicio de sesión válido?¿En que tipo de cliente Windows?
+**7. ¿El inicio de sesion yaiza@midominio.es es un nombre de inicio de sesión válido?¿En que tipo de cliente Windows?** 
+
+**8. Si hemos iniciado sesión en un dominio, podemos iniciar una segunda sesión con otro usuario en modo local?**  
+
+**9. ¿Y con otro usuario del dominio?**  
+
+**10. ¿Se puede iniciar sesión en un dominio con un usuario local del equipo?**  
+
+**11. Cuando compartimos un recurso de un controlador de dominio, ¿estamos asignando permisos sobre el mismo?**
+
+**12. ¿Es cierto que los permisos sobre un recurso solamente se pueden aplicar cuando este está compartido?**  
+
+**13. ¿Qué implica que un usuario tenga concedido el permiso de control total sobre un recurso del controlador de dominio?**  
+
+**14. Si un usuario tiene concedido el permiso de lectura sobre una carpeta compartida en el dominio, ¿puede crear nuevas carpetas dentro del mismo?**  
+
+**15. ¿Qué grupo por defecto tiene concedidos permisos sobre cualquier recurso del dominio?**  
+
+**16. ¿Puede cualquier usuario local compartir recursos del equipo cliente con los usuarios del dominio?**  
+
+**17. ¿Qué particularidad tiene los recursos compartidos cuyo nombre termina en $?**  
+
+**18. ¿Qué recursos se dan a compartir inmediatamente después de la instalación y promoción a controlador de dominio de un equipo con Windows Server?**  
+
+**19. Cuando compartimos un recuso de un cliente. ¿qué usuarios podrán acceder a él: locales o usuarios del dominio?**  
+
+#Actividades Tema 5
+
+**1. ¿Se pueden asignar perfiles móviles a todos los usuarios del dominio?**  
+
+**2. ¿Se pueden asignar perfiles móviles a usuarios locales de un cliente Windows integrado en un dominio?**  
+
+**3. ¿Dónde se guardan los perfiles móviles de usuario, en equipo cliente o en el servidor?**  
+
+**4. ¿Qué indica la variable de entorno %username%?**  
+
+**5. ¿Qué tipo de memoria es la que conviene optimizar en su sistema con Windows Server?**  
+
+**6. ¿Se puede modificar la ubicación del archivo de paginación en Windwos Server?**  
+
+
 
 
 
