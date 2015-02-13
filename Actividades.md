@@ -80,6 +80,9 @@ Si que se pueden instalar en particiones de tipo FAT32
 
 ![](http://i.gyazo.com/109bc9a8c335f804552e092ccd4888ae.png)
 
+
+[Volver al índice](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#%C3%8Dndice)  
+
 #Actividades Tema 2
 
 **1. ¿Todas las versiones de Windows pueden trabajar en varias plataformas hardware?**  
@@ -153,6 +156,9 @@ Los usuarios globales si tenemos instalado el directorio activo
 **18. ¿Es necesario configurar el servicio DNS para dar de alta un controlador de dominio en Windows Server?**  
 
 Si que hay que configurarlo.
+
+
+[Volver al índice](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#%C3%8Dndice)  
 
 #Actividades Tema 3
 
@@ -249,6 +255,8 @@ Los administradores de la red
 Si, si tienes permisos de administrador
 
 
+[Volver al índice](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#%C3%8Dndice)  
+
 #Actividades Tema 4
 
 **1. Una vez que tenemos integrado un equipo en un dominio, ¿podemos configurarlo para que forme solamente aparte un grupo de trabajo?**  
@@ -328,6 +336,9 @@ Que no pueden ser vistos en red
 **19. Cuando compartimos un recuso de un cliente. ¿qué usuarios podrán acceder a él: locales o usuarios del dominio?**  
 
 Si ha sido compartido desde el dominio solo los usuario del dominio podrán acceder a el pero si ha sido compartido desde local solo los usuarios locales
+
+
+[Volver al índice](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#%C3%8Dndice)  
 
 #Actividades Tema 5
 
@@ -416,28 +427,7 @@ Si
 Si que podemos hacerlo
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[Volver al índice](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#%C3%8Dndice)  
 
 ##Actividades Tema 6
 
@@ -519,6 +509,8 @@ Si que se pueden instalar perfectamente.
 * [Vídeo estructura directorios](https://www.youtube.com/watch?v=E_IHBKMrfOU)
 
 
+[Volver al índice](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#%C3%8Dndice)  
+
 ##Actividades Tema 7
 
 **1. ¿Puede iniciar root sesión en el equipo en el equipo directamente?**  
@@ -585,6 +577,8 @@ Con SSH también.
 **21. ¿Puede tener un usuario dos entradas en el fichero /etc/passwd?**  
 
 
+[Volver al índice](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#%C3%8Dndice)  
+
 ##Actividades Tema 8
 
 **1. ¿Qué nombre recibe el servicio de Samba?**
@@ -644,3 +638,6 @@ Si deseamos que pepe pueda disfrutar de los servicios samba, debemos crear a pep
 // Creación de un usuario de samba
 sudo smbpasswd -a pepe
 ```
+
+
+[Volver al índice](https://github.com/AntonioCuevas/sistemas-operativos-en-red/wiki/Actividades#%C3%8Dndice)  
