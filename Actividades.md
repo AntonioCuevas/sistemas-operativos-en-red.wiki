@@ -322,7 +322,11 @@ Que no pueden ser vistos en red
 
 **18. ¿Qué recursos se dan a compartir inmediatamente después de la instalación y promoción a controlador de dominio de un equipo con Windows Server?**  
 
+
+
 **19. Cuando compartimos un recuso de un cliente. ¿qué usuarios podrán acceder a él: locales o usuarios del dominio?**  
+
+Si ha sido compartido desde el dominio solo los usuario del dominio podrán acceder a el pero si ha sido compartido desde local solo los usuarios locales
 
 #Actividades Tema 5
 
