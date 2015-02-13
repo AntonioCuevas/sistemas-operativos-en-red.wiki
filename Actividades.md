@@ -332,18 +332,87 @@ Si ha sido compartido desde el dominio solo los usuario del dominio podrán acce
 
 **1. ¿Se pueden asignar perfiles móviles a todos los usuarios del dominio?**  
 
+Si que se puede
+
 **2. ¿Se pueden asignar perfiles móviles a usuarios locales de un cliente Windows integrado en un dominio?**  
+
+No, porque los usuarios locales solo se pueden usar en ese equipo
 
 **3. ¿Dónde se guardan los perfiles móviles de usuario, en equipo cliente o en el servidor?**  
 
+En el servidor
+
 **4. ¿Qué indica la variable de entorno %username%?**  
+
+Que se sustituye por el nombre de usuario. Indicará el nombre con el que se creará el perfil dentro de la carpeta Perfiles
 
 **5. ¿Qué tipo de memoria es la que conviene optimizar en su sistema con Windows Server?**  
 
+La memoria Virtual
+
 **6. ¿Se puede modificar la ubicación del archivo de paginación en Windwos Server?**  
 
+Si que se puede modificar
 
+**7. ¿En qué disco es conveniente ubicar el archivo de paginación de Windows Server?**  
 
+En el más rapido
+
+**8. ¿Qué usuarios pueden administrar la gestión de cuotas de disco?**  
+
+Los administradores
+
+**9. ¿Cuánto espacio de disco puede utilizar cualquier usuario del dominio sobre un recurso compartido que está en el controlador de dominio?**  
+
+Tanto como disponga el dominio
+
+**10. ¿De qué forma podemos saber cuándo un usuario ha excedido la cuota de disco que tiene asignada?**  
+
+Cuando aparezca el limite que le hemos asigando
+
+**11. Si un usuario tiene acceso a dos carpetas del controlador de dominio y tiene una cuota de disco de 1MB, ¿cuánta información podrá almacenar en cada carpeta?**  
+
+0,5MB en cada carpeta
+
+**12. ¿De qué formas podemos ejecutar el administrador de tareas en Windows Server?**  
+
+Ctrl + Alt + Supr o botón derecho sobre la barra de tareas
+
+**13. ¿Cómo se puede detener un proceso en Windows Server?**  
+
+Desde el administrador de tareas
+
+**14. ¿Se pueden detener todos los servicios que están en ejecución en Windows Server?**  
+
+Los procesos del Sistema operativo no se puede
+
+**15. Si un servicio no se puede detener, ¿a qué puede ser debido?**  
+
+A que es un proceso del SO
+
+**16. ¿En qué ubicaciones se pueden hacer copias de seguridad completas de Windows Server?**  
+
+En un DVD, en otro disco o una partición del disco duro
+
+**17. ¿Para qué se etiqueta un disco de copia de seguridad en Windows Server?**  
+
+Para indicar cuando se ha echo la copia de seguridad
+
+**18. ¿Podemos restaurar una copia de seguridad completa en otro equipo distinto pero de idénticas características  a aquel en el que se realizo una copia de seguridad completa de Windows Server?**  
+
+Si que se puede
+
+**19. ¿Es conveniente programar tareas en un equipo que utilizamos muy de vez en cuando?**  
+
+No es conveniente ya que le estas dando un uso casual
+
+**20 ¿Se pueden asociar las tareas programadas a eventos del sistema?**  
+
+Si
+
+*21. ¿Podemos hacer que una tarea programada apague el sistema?**  
+
+Si que podemos hacerlo
 
 
 
