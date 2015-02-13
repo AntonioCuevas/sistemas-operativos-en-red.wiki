@@ -252,37 +252,73 @@ Si, si tienes permisos de administrador
 
 **1. Una vez que tenemos integrado un equipo en un dominio, ¿podemos configurarlo para que forme solamente aparte un grupo de trabajo?**  
 
+No, cuando está integrado en un dominio, no se puede formar parte de un grupo de trabajo
+
 **2. ¿Qué hay que tener en cuenta antes de integrar un cliente en un dominio?**  
+
+El nombre de cada equipo de la misma red física tiene que ser diferente
+La dirección ip de cada equipo no debe coincidir
+La máscara de subred de los equipos en una misma red física debe ser la misma
 
 **3. ¿De qué formas se pueden unir clientes Windows a un dominio con Windows Server?**  
 
+En mi equipo, en cambiar nombre, hay te sale la opción de dominio.
+
 **4. ¿Es necesario que el clientes que se va a integrar en un dominio cuente con una dirección IP válida?**  
+
+Si que es necesario
 
 **5. ¿Podemos integrar un equipo en dos dominios diferentes?**  
 
+Si, teniendo usuario en cada dominio
+
 **6. ¿Se puede iniciar sesión en modo local si el equipo cliente está unido a un dominio?**  
+
+Si que se puede
 
 **7. ¿El inicio de sesion yaiza@midominio.es es un nombre de inicio de sesión válido?¿En que tipo de cliente Windows?** 
 
+Si que es un inicio de sesión, se usa en Windows XP, Vista y 7
+
 **8. Si hemos iniciado sesión en un dominio, podemos iniciar una segunda sesión con otro usuario en modo local?**  
+
+No, con un cliente solo podemos iniciar una sesión
 
 **9. ¿Y con otro usuario del dominio?**  
 
+No, solo se puede tener una sesión inciada
+
 **10. ¿Se puede iniciar sesión en un dominio con un usuario local del equipo?**  
+
+No, porque primero tiene que estar creado en el dominio
 
 **11. Cuando compartimos un recurso de un controlador de dominio, ¿estamos asignando permisos sobre el mismo?**
 
+No
+
 **12. ¿Es cierto que los permisos sobre un recurso solamente se pueden aplicar cuando este está compartido?**  
+
+No, se pueden asignar en cualquier momento
 
 **13. ¿Qué implica que un usuario tenga concedido el permiso de control total sobre un recurso del controlador de dominio?**  
 
+Que puede modificar todo lo que el quiera
+
 **14. Si un usuario tiene concedido el permiso de lectura sobre una carpeta compartida en el dominio, ¿puede crear nuevas carpetas dentro del mismo?**  
+
+No, únicamente puede ver lo que hay dentro de la carpeta
 
 **15. ¿Qué grupo por defecto tiene concedidos permisos sobre cualquier recurso del dominio?**  
 
+Administradores
+
 **16. ¿Puede cualquier usuario local compartir recursos del equipo cliente con los usuarios del dominio?**  
 
+No
+
 **17. ¿Qué particularidad tiene los recursos compartidos cuyo nombre termina en $?**  
+
+Que no pueden ser vistos en red
 
 **18. ¿Qué recursos se dan a compartir inmediatamente después de la instalación y promoción a controlador de dominio de un equipo con Windows Server?**  
 
